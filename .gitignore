@@ -1,0 +1,25 @@
+# Keys and credentials
+*.pem
+*.ppk
+*.key
+.env
+.env.*
+.aws/
+*credentials*
+*accessKeys*.csv
+
+# Vault
+.vault-token
+vault/data/
+*unseal*
+*init-keys*
+
+# Terraform state
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Logs and system files
+*.log
+.DS_Store
+Thumbs.db
