@@ -14,7 +14,7 @@ Write a shell script that installs nginx, starts it, enables it at boot and serv
 
 ## Output
 
-![nginx Hello World page](output.png)
+![nginx Hello World page](nginx_hello_world.png)
 
 ## What broke
 
