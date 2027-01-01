@@ -7,10 +7,8 @@ Write a shell script that installs nginx, starts it, enables it at boot and serv
 ## How to run
 
 1. Launch an EC2 instance with Amazon Linux 2023.
-2. In the security group, allow HTTP on port 80.
-3. Connect to the instance and switch to root with `sudo -i`.
-4. Save [install.sh](install.sh) on the instance and run `bash install.sh`.
-5. Open `http://<instance public IP>`.
+2. Save [install.sh](install.sh) on the instance and run `bash install.sh`.
+3. Open `http://<instance public IP>`.
 
 ## Output
 
